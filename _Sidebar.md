@@ -1,4 +1,4 @@
-#Home
+#[Home](https://github.com/nmetulev/comet/wiki)
 
 ##Controls
 * [RefreshableListView](https://github.com/nmetulev/comet/wiki/RefreshableListView)
