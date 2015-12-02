@@ -1,7 +1,7 @@
 #[Home](https://github.com/nmetulev/comet/wiki)
 
 ##Controls
-* [RefreshableListView](https://github.com/nmetulev/comet/wiki/RefreshableListView)
+* [PullToRefreshListView](https://github.com/nmetulev/comet/wiki/PullToRefreshListView)
 * [SlidableListItem](https://github.com/nmetulev/comet/wiki/SlidableListItem)
 
 ##Converters
