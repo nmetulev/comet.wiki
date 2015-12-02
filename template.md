@@ -16,12 +16,18 @@ Image
 
 ### Events
 
-**Event**:  Description
+Event | Description
+----- | -----------
+Event | Description
 
 ### Methods
 
-**Method**: Description
+Method | Description
+------ | -----------
+Method | Description
 
 ### Properties
 
-**Property (type)**: Description
+Property (type) | Description
+--------------- | -----------
+Property (type) | Description
