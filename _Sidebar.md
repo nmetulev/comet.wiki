@@ -1,5 +1,7 @@
 #[Home](https://github.com/nmetulev/comet/wiki)
 
+##[Get Started](https://github.com/nmetulev/comet/wiki/Get-Started)
+
 ##Controls
 * [PullToRefreshListView](https://github.com/nmetulev/comet/wiki/PullToRefreshListView)
 * [SlidableListItem](https://github.com/nmetulev/comet/wiki/SlidableListItem)
