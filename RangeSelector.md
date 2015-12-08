@@ -30,4 +30,4 @@ Property (type) | Description
 Minimum (double) | The lower bounds of the RangeSelector - or what is the lowest a user can select
 Maximum (double) | The upper bounds of the RangeSelector - or what is the highest a user can select
 RangeMin (double) | Current lower bound selected
-RangeMin (double) | Current upper bound selected
+RangeMax (double) | Current upper bound selected
