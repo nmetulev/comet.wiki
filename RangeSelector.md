@@ -13,7 +13,7 @@ RangeSelector is a "double slider" control for range values.
 
 ## Example
 
-Image
+![Imgur](http://i.imgur.com/ErimI0g.gif)
 
 ## Members
 
