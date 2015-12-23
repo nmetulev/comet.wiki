@@ -5,6 +5,7 @@
 ##Controls
 * [PullToRefreshListView](https://github.com/nmetulev/comet/wiki/PullToRefreshListView)
 * [SlidableListItem](https://github.com/nmetulev/comet/wiki/SlidableListItem)
+* [RangeSelector](https://github.com/nmetulev/comet/wiki/RangeSelector)
 
 ##Converters
 * [DateTimeFormatConverter](https://github.com/nmetulev/comet/wiki/DateTimeFormatConverter)
